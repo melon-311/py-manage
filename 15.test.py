@@ -132,7 +132,7 @@ while True:
                 print(f"英语的平均分是{english_total / num:.2f}")
                 print(f"英语最高分的学生为：{','.join(english_max_list)}，他们的成绩是{english_max}分")
                 print(f"英语最低分的学生为：{','.join(english_min_list)}，他们的成绩是{english_min}分")
-#利用join将容器的元素（要是字符串）分隔，格式：'(分隔符)'.join(容器）
+#利用join将容器的元素（要是字符串）拼接，格式：'(拼接符)'.join(容器）
         case "7":
             print("您已成功退出系统，再见")
             break
