@@ -31,9 +31,9 @@
 
 ### 运行命令
 ```bash
-python classroom.py
+python 15.test.py
 ```
-> 注意：请将 `classroom.py` 替换为你的实际文件名。
+> 注意：请将 `15.test.py` 替换为你的实际文件名。
 
 ---
 
